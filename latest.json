@@ -1,0 +1,15 @@
+{
+  "version": "0.2.25",
+  "date": "2026-12-09",
+  "notes": "reference initials by signatory; WRO documents per DO 246 s.2024 (#13)",
+  "android": {
+    "file": "DPWH-Helper.apk",
+    "sha256": "15374adef527a0f4fb2fe5eec0d777b394f81c4004417fc7aa8b6709f721db24",
+    "size": 52443441
+  },
+  "windows": {
+    "file": "DPWH-Helper-setup.exe",
+    "sha256": "33437ae70263a3f1f70e50ef337c8a9ed1c42234558f085eb001623f066bd877",
+    "size": 3907773
+  }
+}
