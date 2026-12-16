@@ -1,0 +1,15 @@
+{
+  "version": "0.2.29",
+  "date": "2026-12-16",
+  "notes": "VO documents follow DO 246; WRO date saved; Windows app syncs before closing (#17)",
+  "android": {
+    "file": "DPWH-Helper.apk",
+    "sha256": "b1313a1038f68df097700ed3bafa5c8d2bb2c72f9fd718611d2c476a70abc311",
+    "size": 52535405
+  },
+  "windows": {
+    "file": "DPWH-Helper-setup.exe",
+    "sha256": "ee8f44a3651b6dc411d32053f20156bc48041f2d05758deb449202e0bfd1d0cf",
+    "size": 3905028
+  }
+}
